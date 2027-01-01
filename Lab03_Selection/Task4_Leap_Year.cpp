@@ -1,0 +1,6 @@
+#include <iostream>
+int main() {
+    int year; std::cin >> year;
+    bool leap = (year % 400 == 0) || (year % 4 == 0 && year % 100 != 0);
+    std::cout << (leap ? "Leap year\n" : "Not a leap year\n");
+}
